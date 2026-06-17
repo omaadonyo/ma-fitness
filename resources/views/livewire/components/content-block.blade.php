@@ -26,11 +26,11 @@
     </div>
     <div class="{{ $reverse ? 'lg:order-1' : '' }} relative">
         @if ($image)
-            <img src="{{ $image }}" alt="{{ $title }}" class="w-full rounded-3xl shadow-2xl shadow-black/30" loading="lazy">
+            <img src="{{ $image }}" alt="{{ $title }}" class="w-full rounded-lg shadow-2xl shadow-black/30" loading="lazy">
         @else
-            <div class="aspect-[4/3] rounded-3xl overflow-hidden group cursor-pointer relative">
-                <div class="absolute -inset-4 bg-gradient-to-br from-brand-blue/20 to-brand-red/20 rounded-[2rem] blur-2xl opacity-50"></div>
-                <img src="/images/BO2A9678.JPG" alt="MA-Fitness" class="relative img-cover rounded-2xl group-hover:scale-105 transition-transform duration-700 shadow-2xl shadow-black/30" loading="lazy">
+            <div class="aspect-[4/3] rounded-lg overflow-hidden group cursor-pointer relative">
+                <div class="absolute -inset-4 bg-gradient-to-br from-brand-blue/20 to-brand-red/20 rounded-xl blur-2xl opacity-50"></div>
+                <img src="/images/BO2A9678.JPG" alt="MA-Fitness" class="relative img-cover rounded-md group-hover:scale-105 transition-transform duration-700 shadow-2xl shadow-black/30" loading="lazy">
             </div>
         @endif
     </div>

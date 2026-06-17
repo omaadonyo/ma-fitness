@@ -1,7 +1,7 @@
-<div class="glass-card rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-500 border border-white/5 glass-card-hover"
+<div class="glass-card rounded-lg p-8 shadow-card hover:shadow-card-hover transition-all duration-500 border border-white/5 glass-card-hover"
      wire:key="dashboard-{{ $title }}">
     <div class="flex items-center gap-4 mb-6">
-        <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center text-2xl">
+        <div class="w-14 h-14 rounded-md glass flex items-center justify-center text-2xl">
             @if ($icon)
                 <img src="{{ $icon }}" alt="" class="w-7 h-7" loading="lazy">
             @else

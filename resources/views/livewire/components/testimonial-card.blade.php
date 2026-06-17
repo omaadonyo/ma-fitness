@@ -1,4 +1,4 @@
-<div class="glass-card rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-500 hover:-translate-y-1 border border-white/5 glass-card-hover"
+<div class="glass-card rounded-lg p-8 shadow-card hover:shadow-card-hover transition-all duration-500 hover:-translate-y-1 border border-white/5 glass-card-hover"
      x-intersect:enter="$el.style.opacity='1'; $el.style.transform='translateY(0)'"
      style="opacity:0; transform:translateY(40px); transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1)">
     <div class="flex items-center gap-1 mb-6">

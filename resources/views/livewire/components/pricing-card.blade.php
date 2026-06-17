@@ -1,4 +1,4 @@
-<div class="relative glass-card rounded-3xl p-8 shadow-card transition-all duration-500 border overflow-hidden"
+<div class="relative glass-card rounded-lg p-8 shadow-card transition-all duration-500 border overflow-hidden"
      :class="isFeatured ? 'border-brand-blue/40 ring-1 ring-brand-blue/20 scale-105 shadow-glow-blue' : 'border-white/5 hover:shadow-card-hover hover:scale-[1.02]'"
      x-data="{ hovered: false }"
      @mouseenter="hovered = true" @mouseleave="hovered = false"

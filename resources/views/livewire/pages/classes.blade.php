@@ -41,12 +41,12 @@
             <div class="space-y-3 max-w-4xl mx-auto">
                 @php $dayClasses = $schedule; @endphp
                 @forelse ($dayClasses as $index => $class)
-                    <div class="group glass-card rounded-2xl p-5 border border-white/5 hover:shadow-card-hover transition-all duration-500 hover:-translate-y-0.5 cursor-pointer"
+                    <div class="group glass-card rounded-md p-5 border border-white/5 hover:shadow-card-hover transition-all duration-500 hover:-translate-y-0.5 cursor-pointer"
                          x-intersect:enter="$el.style.opacity='1'; $el.style.transform='translateY(0)'"
                          style="opacity:0; transform:translateY(20px); transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1) {{ $index * 40 }}ms"
                          @click="$wire.openBooking({{ $index }})">
                         <div class="flex items-center gap-4 sm:gap-6">
-                            <div class="hidden sm:flex flex-col items-center justify-center w-20 h-20 rounded-2xl bg-white/5 border border-white/5 flex-shrink-0">
+                            <div class="hidden sm:flex flex-col items-center justify-center w-20 h-20 rounded-md bg-white/5 border border-white/5 flex-shrink-0">
                                 <span class="text-2xl font-black text-white">{{ explode(':', $class['time'])[1] }}</span>
                                 <span class="text-xs text-white/40 -mt-0.5">{{ explode(':', $class['time'])[0] }}:00</span>
                             </div>
@@ -82,7 +82,7 @@
                     </div>
                 @empty
                     <div class="text-center py-20">
-                        <div class="w-20 h-20 rounded-2xl glass flex items-center justify-center mx-auto mb-6">
+                        <div class="w-20 h-20 rounded-md glass flex items-center justify-center mx-auto mb-6">
                             <svg class="w-10 h-10 text-white/30" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-2">No classes today</h3>
@@ -113,11 +113,11 @@
              x-transition:leave-start="opacity-100 scale-100 translate-y-0"
              x-transition:leave-end="opacity-0 scale-95 translate-y-8">
             @if ($selectedClass)
-                <div class="rounded-3xl p-8" style="background: #0a0a0a; border: 1px solid rgba(255,255,255,0.08);">
+                <div class="rounded-lg p-8" style="background: #0a0a0a; border: 1px solid rgba(255,255,255,0.08);">
                     @if ($booked)
                         {{-- Success state --}}
                         <div class="text-center py-6">
-                            <div class="w-20 h-20 rounded-2xl bg-green-500/20 flex items-center justify-center mx-auto mb-6">
+                            <div class="w-20 h-20 rounded-md bg-green-500/20 flex items-center justify-center mx-auto mb-6">
                                 <svg class="w-10 h-10 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                             </div>
                             <h3 class="text-2xl font-black text-white mb-2">You're Booked!</h3>
@@ -144,7 +144,7 @@
 
                         <p class="text-white/40 text-sm mb-6 leading-relaxed">{{ $selectedClass['description'] }}</p>
 
-                        <div class="flex items-center gap-3 mb-6 p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <div class="flex items-center gap-3 mb-6 p-4 rounded-md bg-white/[0.03] border border-white/5">
                             <div class="w-3 h-3 rounded-full bg-green-400 anim-pulse-slow"></div>
                             <div>
                                 <span class="text-white font-semibold text-sm">{{ $selectedClass['capacity'] - $selectedClass['booked'] }} spots remaining</span>

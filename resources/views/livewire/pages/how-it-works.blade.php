@@ -33,15 +33,15 @@
                     <div class="relative pl-0 md:pl-20 pb-16 last:pb-0"
                          x-intersect:enter="$el.style.opacity='1'; $el.style.transform='translateX(0)'"
                          style="opacity:0; transform:translateX(-30px); transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1) {{ $index * 150 }}ms">
-                        <div class="hidden md:flex absolute left-0 top-0 w-16 h-16 rounded-2xl items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-blue/30 bg-gradient-to-br from-brand-blue to-brand-blue-dark">
+                        <div class="hidden md:flex absolute left-0 top-0 w-16 h-16 rounded-md items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-blue/30 bg-gradient-to-br from-brand-blue to-brand-blue-dark">
                             {{ $index + 1 }}
                         </div>
-                        <div class="glass-card rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-500 border border-white/5">
+                        <div class="glass-card rounded-lg p-8 shadow-card hover:shadow-card-hover transition-all duration-500 border border-white/5">
                             <div class="flex md:hidden w-12 h-12 rounded-xl bg-gradient-to-br from-brand-blue to-brand-blue-dark items-center justify-center text-white font-bold text-lg mb-4 shadow-lg shadow-brand-blue/20">
                                 {{ $index + 1 }}
                             </div>
                             @if ($step['image'] ?? false)
-                                <img src="{{ $step['image'] }}" alt="{{ $step['title'] }}" class="w-full h-56 object-cover rounded-2xl mb-6 shadow-lg" loading="lazy">
+                                <img src="{{ $step['image'] }}" alt="{{ $step['title'] }}" class="w-full h-56 object-cover rounded-md mb-6 shadow-lg" loading="lazy">
                             @endif
                             <h3 class="text-2xl font-black text-white mb-3">{{ $step['title'] }}</h3>
                             <p class="text-white/50 text-lg leading-relaxed">{{ $step['content'] ?? $step['subtitle'] ?? '' }}</p>
@@ -60,13 +60,13 @@
                         <div class="relative pl-0 md:pl-20 pb-16 last:pb-0"
                              x-intersect:enter="$el.style.opacity='1'; $el.style.transform='translateX(0)'"
                              style="opacity:0; transform:translateX(-30px); transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1) {{ $index * 150 }}ms">
-                            <div class="hidden md:flex absolute left-0 top-0 w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-blue to-brand-blue-dark items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-blue/30">
+                            <div class="hidden md:flex absolute left-0 top-0 w-16 h-16 rounded-md bg-gradient-to-br from-brand-blue to-brand-blue-dark items-center justify-center text-white font-black text-xl shadow-lg shadow-brand-blue/30">
                                 {{ $index + 1 }}
                             </div>
-                            <div class="glass-card rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-500 border border-white/5">
+                            <div class="glass-card rounded-lg p-8 shadow-card hover:shadow-card-hover transition-all duration-500 border border-white/5">
                                 <div class="flex md:hidden w-12 h-12 rounded-xl bg-gradient-to-br from-brand-blue to-brand-blue-dark items-center justify-center text-white font-bold text-lg mb-4 shadow-lg shadow-brand-blue/20">{{ $index + 1 }}</div>
                                 @if ($step['image'] ?? false)
-                                    <img src="{{ $step['image'] }}" alt="{{ $step['title'] }}" class="w-full h-56 object-cover rounded-2xl mb-6 shadow-lg" loading="lazy">
+                                    <img src="{{ $step['image'] }}" alt="{{ $step['title'] }}" class="w-full h-56 object-cover rounded-md mb-6 shadow-lg" loading="lazy">
                                 @endif
                                 <h3 class="text-2xl font-black text-white mb-3">{{ $step['title'] }}</h3>
                                 <p class="text-white/50 text-lg leading-relaxed">{{ $step['description'] }}</p>

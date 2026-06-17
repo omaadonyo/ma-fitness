@@ -1,7 +1,7 @@
-<div class="glass-card rounded-3xl p-8 text-center shadow-card hover:shadow-card-hover transition-all duration-500 hover:-translate-y-2 border border-white/5"
+<div class="glass-card rounded-lg p-8 text-center shadow-card hover:shadow-card-hover transition-all duration-500 hover:-translate-y-2 border border-white/5"
      x-intersect:enter="$el.style.opacity='1'; $el.style.transform='translateY(0) scale(1)'"
      style="opacity:0; transform:translateY(30px); transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1)">
-    <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-5 glass">
+    <div class="w-16 h-16 rounded-md flex items-center justify-center text-3xl mx-auto mb-5 glass">
         @if ($icon)
             <img src="{{ $icon }}" alt="" class="w-8 h-8" loading="lazy">
         @else

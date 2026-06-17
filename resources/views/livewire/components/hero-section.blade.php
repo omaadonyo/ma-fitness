@@ -107,8 +107,8 @@
                      x-data="{ sideCurrent: 0, sideImages: ['/images/BO2A9703.JPG','/images/BO2A9737.JPG','/images/BO2A9657.JPG','/images/BO2A9620.JPG'] }"
                      x-init="setInterval(() => { sideCurrent = (sideCurrent + 1) % sideImages.length }, 5000)">
                     <div class="relative">
-                        <div class="absolute -inset-4 bg-gradient-to-br from-brand-blue/20 to-brand-red/20 rounded-[2rem] blur-2xl"></div>
-                        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl shadow-black/50">
+                        <div class="absolute -inset-4 bg-gradient-to-br from-brand-blue/20 to-brand-red/20 rounded-xl blur-2xl"></div>
+                        <div class="relative w-full aspect-[4/3] rounded-md overflow-hidden shadow-2xl shadow-black/50">
                             <template x-for="(img, i) in sideImages" :key="'side-'+i">
                                 <img :src="img" alt="MA-Fitness Gym"
                                      x-show="sideCurrent === i"
@@ -121,7 +121,7 @@
                                      class="absolute inset-0 w-full h-full object-cover">
                             </template>
                         </div>
-                        <div class="absolute -bottom-6 -left-6 glass rounded-2xl p-6 shadow-xl max-w-[220px]">
+                        <div class="absolute -bottom-6 -left-6 glass rounded-md p-6 shadow-xl max-w-[220px]">
                             <div class="flex items-center gap-3">
                                 <div class="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center">
                                     <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -132,7 +132,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="absolute -top-4 -right-4 w-24 h-24 rounded-2xl bg-gradient-to-br from-brand-red to-brand-red-dark flex items-center justify-center shadow-lg shadow-brand-red/30">
+                        <div class="absolute -top-4 -right-4 w-24 h-24 rounded-md bg-gradient-to-br from-brand-red to-brand-red-dark flex items-center justify-center shadow-lg shadow-brand-red/30">
                             <div class="text-center">
                                 <div class="text-white font-bold text-lg">#1</div>
                                 <div class="text-white/70 text-[10px] leading-tight">Fitness<br>Platform</div>

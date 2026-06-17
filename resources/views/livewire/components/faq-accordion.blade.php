@@ -1,9 +1,9 @@
 <div class="space-y-4 max-w-3xl mx-auto">
     @foreach ($faqs as $index => $faq)
-        <div class="glass-card rounded-2xl border border-white/5 overflow-hidden transition-all duration-300 shadow-card hover:shadow-card-hover"
+        <div class="glass-card rounded-lg border border-white/5 overflow-hidden transition-all duration-300 shadow-card hover:shadow-card-hover"
              x-data="{ open: @js($openIndex === $index) }">
             <button @click="open = !open; $wire.toggle({{ $index }})"
-                    class="w-full flex items-center justify-between p-6 text-left focus:outline-none focus:ring-2 focus:ring-brand-blue/50 rounded-2xl transition-all duration-300"
+                    class="w-full flex items-center justify-between p-6 text-left focus:outline-none focus:ring-2 focus:ring-brand-blue/50 rounded-lg transition-all duration-300"
                     :class="open ? 'bg-gradient-to-r from-brand-blue/5 to-transparent' : 'hover:bg-white/[0.02]'"
                     :aria-expanded="open"
                     aria-controls="faq-answer-{{ $index }}">

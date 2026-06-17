@@ -55,7 +55,7 @@
                 <template x-for="(item, i) in gallery" :key="i">
                     <div x-intersect:enter="$el.style.opacity='1'; $el.style.transform='scale(1)'"
                          :style="`opacity:0; transform:scale(0.95); transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1) ${i * 50}ms`"
-                         class="group relative overflow-hidden rounded-2xl cursor-pointer"
+                         class="group relative overflow-hidden rounded-lg cursor-pointer"
                          :class="i === 0 ? 'aspect-[4/5] col-span-2 row-span-2' : 'aspect-square'"
                          @click="lightbox = i">
                         <img :src="item.src" :alt="item.label" class="img-cover group-hover:scale-110 transition-transform duration-700" loading="lazy">
@@ -97,7 +97,7 @@
                          x-transition:leave="transition-all duration-300 ease-in"
                          x-transition:leave-start="opacity-100 scale-100"
                          x-transition:leave-end="opacity-0 scale-90"
-                         class="max-h-[85vh] max-w-[90vw] object-contain rounded-2xl cursor-default"
+                         class="max-h-[85vh] max-w-[90vw] object-contain rounded-lg cursor-default"
                          @click.stop>
                 </template>
                 <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-10">

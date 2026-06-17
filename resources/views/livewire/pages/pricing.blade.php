@@ -67,7 +67,7 @@
             {{-- Comparison Table --}}
             <div class="mt-24" x-intersect:enter="$el.style.opacity='1'; $el.style.transform='translateY(0)'" style="opacity:0; transform:translateY(20px); transition: all 0.6s ease">
                 <h3 class="text-3xl font-black text-white text-center mb-10">Compare <span class="text-gradient-blue">Plans</span></h3>
-                <div class="overflow-x-auto glass rounded-3xl shadow-card border border-white/5">
+                <div class="overflow-x-auto glass rounded-lg shadow-card border border-white/5">
                     <table class="w-full text-left border-collapse">
                         <thead>
                             <tr class="border-b border-white/5 bg-white/[0.02]">
