@@ -52,63 +52,48 @@
         <div class="absolute bottom-32 right-10 w-[500px] h-[500px] bg-brand-red/10 rounded-full blur-[150px] anim-float"></div>
     </div>
 
-    <div class="relative z-10 w-full section-padding">
+    <div class="relative z-10 w-full section-padding py-20 lg:py-28">
         <div class="container-max">
-            <div class="grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
-                <div class="space-y-8" x-show="visible" x-transition:enter-start="opacity-0 translate-y-12" x-transition:enter="duration-800">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-sm">
-                        <span class="w-2 h-2 rounded-full bg-green-400 anim-pulse-slow"></span>
-                        <span class="text-white/70">AI-Powered Fitness Platform</span>
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="space-y-6 max-w-xl" x-show="visible" x-transition:enter-start="opacity-0 translate-y-12" x-transition:enter="duration-800">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 glass rounded text-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-green-400 anim-pulse-slow"></span>
+                        <span class="text-white/60 text-xs tracking-wide uppercase">AI-Powered Fitness Platform</span>
                     </div>
 
-                    <h1 class="text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-black text-white leading-[1.05] tracking-tight">
-                        {!! $headline ?: 'Transform<br><span class="text-gradient-blue">Your Body</span><br>Transform Your Life' !!}
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-white leading-[1.08] tracking-tight">
+                        {!! $headline ?: '<span class="text-gradient-blue">Transform</span><br>Your Body,<br>Transform Your Life' !!}
                     </h1>
 
-                    <p class="text-lg sm:text-xl text-white/50 max-w-xl leading-relaxed">
-                        {{ $subheadline ?: 'Experience the ultimate fitness journey with AI-powered training plans, smart nutrition, and world-class facilities at MA-Fitness Gym.' }}
+                    <p class="text-base sm:text-lg text-white/50 leading-relaxed">
+                        {{ $subheadline ?: 'AI-powered training plans, smart nutrition, and world-class facilities — your complete fitness journey starts here.' }}
                     </p>
 
-                    <div class="flex flex-wrap gap-4">
+                    <div class="flex flex-wrap gap-3 pt-2">
                         @if ($ctaText)
-                            <a href="{{ $ctaUrl }}" class="btn-primary text-lg group">
+                            <a href="{{ $ctaUrl }}" class="btn-primary text-base group">
                                 <span class="relative z-10 flex items-center gap-2">
                                     {{ $ctaText }}
-                                    <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
                                 </span>
                                 <span class="shine"></span>
                             </a>
                         @endif
-                        <a href="#features" class="btn-secondary text-lg">
+                        <a href="#features" class="btn-secondary text-base">
                             <span class="flex items-center gap-2">
                                 Explore More
-                                <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-y-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
                             </span>
                         </a>
                     </div>
-
-                    <div class="flex flex-wrap gap-10 pt-4">
-                        <div>
-                            <div class="text-3xl font-black text-white">500+</div>
-                            <div class="text-sm text-white/40">Active Members</div>
-                        </div>
-                        <div>
-                            <div class="text-3xl font-black text-white">12+</div>
-                            <div class="text-sm text-white/40">Expert Trainers</div>
-                        </div>
-                        <div>
-                            <div class="text-3xl font-black text-white">4.9</div>
-                            <div class="text-sm text-white/40">Avg Rating</div>
-                        </div>
-                    </div>
                 </div>
 
-                <div class="hidden lg:block relative" x-show="visible" x-transition:enter-start="opacity-0 scale-90 translate-x-12" x-transition:enter="duration-800 delay-200"
+                <div class="hidden lg:block relative" x-show="visible" x-transition:enter-start="opacity-0 scale-95 translate-x-12" x-transition:enter="duration-800 delay-200"
                      x-data="{ sideCurrent: 0, sideImages: ['/images/BO2A9703.JPG','/images/BO2A9737.JPG','/images/BO2A9657.JPG','/images/BO2A9620.JPG'] }"
                      x-init="setInterval(() => { sideCurrent = (sideCurrent + 1) % sideImages.length }, 5000)">
                     <div class="relative">
-                        <div class="absolute -inset-4 bg-gradient-to-br from-brand-blue/20 to-brand-red/20 rounded-xl blur-2xl"></div>
-                        <div class="relative w-full aspect-[4/3] rounded-md overflow-hidden shadow-2xl shadow-black/50">
+                        <div class="absolute -inset-6 bg-gradient-to-br from-brand-blue/30 to-brand-red/20 rounded-lg blur-3xl"></div>
+                        <div class="relative w-full aspect-[4/3] rounded overflow-hidden shadow-2xl shadow-black/60">
                             <template x-for="(img, i) in sideImages" :key="'side-'+i">
                                 <img :src="img" alt="MA-Fitness Gym"
                                      x-show="sideCurrent === i"
@@ -120,23 +105,6 @@
                                      x-transition:leave-end="opacity-0 scale-95"
                                      class="absolute inset-0 w-full h-full object-cover">
                             </template>
-                        </div>
-                        <div class="absolute -bottom-6 -left-6 glass rounded-md p-6 shadow-xl max-w-[220px]">
-                            <div class="flex items-center gap-3">
-                                <div class="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center">
-                                    <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                                </div>
-                                <div>
-                                    <div class="text-white font-bold text-lg">98%</div>
-                                    <div class="text-white/50 text-xs">Success Rate</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="absolute -top-4 -right-4 w-24 h-24 rounded-md bg-gradient-to-br from-brand-red to-brand-red-dark flex items-center justify-center shadow-lg shadow-brand-red/30">
-                            <div class="text-center">
-                                <div class="text-white font-bold text-lg">#1</div>
-                                <div class="text-white/70 text-[10px] leading-tight">Fitness<br>Platform</div>
-                            </div>
                         </div>
                     </div>
                 </div>

@@ -101,6 +101,34 @@
     background: radial-gradient(ellipse at center, rgba(9,144,208,0.08) 0%, transparent 70%);
 }
 
+@utility gradient-features {
+    background: linear-gradient(180deg, #000000 0%, #050d15 40%, #000000 100%);
+}
+
+@utility gradient-gallery {
+    background: linear-gradient(180deg, #050d15 0%, #0a0505 40%, #000000 100%);
+}
+
+@utility gradient-pricing {
+    background: linear-gradient(180deg, #000000 0%, #05080a 50%, #000000 100%);
+}
+
+@utility gradient-testimonials {
+    background: linear-gradient(180deg, #0a0505 0%, #000000 50%, #050d15 100%);
+}
+
+@utility overlay-fade-blue {
+    background: linear-gradient(135deg, rgba(9,144,208,0.4) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.8) 100%);
+}
+
+@utility overlay-fade-red {
+    background: linear-gradient(135deg, rgba(169,25,37,0.3) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.8) 100%);
+}
+
+@utility overlay-fade-mixed {
+    background: linear-gradient(135deg, rgba(9,144,208,0.15) 0%, rgba(0,0,0,0.5) 40%, rgba(169,25,37,0.1) 100%);
+}
+
 @utility text-gradient-blue {
     background-clip: text;
     -webkit-background-clip: text;
@@ -161,7 +189,7 @@
     background-image: linear-gradient(to right, var(--color-brand-red), var(--color-brand-red-dark));
     color: white;
     font-weight: 700;
-    border-radius: 0.75rem;
+    border-radius: 0.5rem;
     overflow: hidden;
     transition: all 0.5s;
     box-shadow: 0 4px 6px -1px rgba(169, 25, 37, 0.25), 0 10px 15px -3px rgba(169, 25, 37, 0.25);
@@ -180,7 +208,7 @@
     border: 1px solid rgba(255, 255, 255, 0.08);
     color: white;
     font-weight: 600;
-    border-radius: 0.75rem;
+    border-radius: 0.5rem;
     transition: all 0.3s;
     &:hover {
         background: rgba(255, 255, 255, 0.10);

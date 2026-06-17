@@ -3,7 +3,8 @@
     <section class="relative overflow-hidden min-h-[50vh] flex items-center pt-20">
         <div class="absolute inset-0">
             <img src="/images/BO2A9755.JPG" alt="" class="w-full h-full object-cover" loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/60"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-black/40"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
         </div>
         <div class="absolute inset-0 opacity-20">
             <div class="absolute top-20 right-20 w-80 h-80 bg-brand-blue/30 rounded-full blur-[120px]"></div>

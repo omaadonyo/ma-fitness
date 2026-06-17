@@ -3,7 +3,8 @@
     <section class="relative overflow-hidden min-h-[50vh] flex items-center pt-20">
         <div class="absolute inset-0">
             <img src="/images/BO2A9639.JPG" alt="" class="w-full h-full object-cover" loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/60"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-black/40"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
         </div>
         <div class="absolute top-20 right-20 w-80 h-80 bg-brand-blue/30 rounded-full blur-[120px] opacity-20"></div>
         <div class="relative section-padding w-full">
@@ -29,7 +30,7 @@
             <div class="flex gap-2 mb-10 overflow-x-auto pb-2 justify-center flex-wrap">
                 @foreach (['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'] as $i => $day)
                     <button wire:click="selectDay({{ $i }})"
-                            class="px-5 py-3 rounded-xl font-bold text-sm transition-all duration-300 flex-shrink-0"
+                            class="px-5 py-3 rounded-lg font-bold text-sm transition-all duration-300 flex-shrink-0"
                             :class="$wire.selectedDay === {{ $i }} ? 'bg-gradient-to-r from-brand-blue to-brand-blue-dark text-white shadow-lg shadow-brand-blue/25' : 'glass text-white/50 hover:text-white hover:bg-white/10'">
                         <span class="block text-xs opacity-60 mb-0.5">{{ substr($day, 0, 3) }}</span>
                         <span class="block">{{ now()->startOfWeek()->addDays($i)->format('d') }}</span>
@@ -137,7 +138,7 @@
                                     {{ $selectedClass['time'] }} · {{ $selectedClass['duration'] }} · {{ $selectedClass['instructor'] }}
                                 </p>
                             </div>
-                            <button @click="$wire.closeBooking()" class="p-2 rounded-xl hover:bg-white/10 transition-all duration-300">
+                            <button @click="$wire.closeBooking()" class="p-2 rounded-lg hover:bg-white/10 transition-all duration-300">
                                 <svg class="w-5 h-5 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                             </button>
                         </div>
@@ -156,24 +157,24 @@
                             <div>
                                 <label for="bookerName" class="block text-sm font-medium text-white/60 mb-1.5">Your Name *</label>
                                 <input wire:model="bookerName" id="bookerName" type="text" required
-                                       class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-white/30 focus:outline-none focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/30 transition-all duration-300"
+                                       class="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-white placeholder-white/30 focus:outline-none focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/30 transition-all duration-300"
                                        placeholder="Enter your name">
                                 @error('bookerName') <span class="text-xs text-brand-red mt-1 block">{{ $message }}</span> @enderror
                             </div>
                             <div>
                                 <label for="bookerEmail" class="block text-sm font-medium text-white/60 mb-1.5">Email Address *</label>
                                 <input wire:model="bookerEmail" id="bookerEmail" type="email" required
-                                       class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-white/30 focus:outline-none focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/30 transition-all duration-300"
+                                       class="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-white placeholder-white/30 focus:outline-none focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/30 transition-all duration-300"
                                        placeholder="your@email.com">
                                 @error('bookerEmail') <span class="text-xs text-brand-red mt-1 block">{{ $message }}</span> @enderror
                             </div>
                             <div>
                                 <label for="bookerPhone" class="block text-sm font-medium text-white/60 mb-1.5">Phone (optional)</label>
                                 <input wire:model="bookerPhone" id="bookerPhone" type="tel"
-                                       class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-white/30 focus:outline-none focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/30 transition-all duration-300"
+                                       class="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-white placeholder-white/30 focus:outline-none focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/30 transition-all duration-300"
                                        placeholder="+1 (555) 000-0000">
                             </div>
-                            <button type="submit" class="w-full py-4 bg-gradient-to-r from-brand-blue to-brand-blue-dark text-white font-bold rounded-xl shadow-lg shadow-brand-blue/25 hover:shadow-xl hover:shadow-brand-blue/30 transition-all duration-300">
+                            <button type="submit" class="w-full py-4 bg-gradient-to-r from-brand-blue to-brand-blue-dark text-white font-bold rounded-lg shadow-lg shadow-brand-blue/25 hover:shadow-xl hover:shadow-brand-blue/30 transition-all duration-300">
                                 Confirm Booking
                             </button>
                         </form>
